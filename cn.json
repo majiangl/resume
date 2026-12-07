@@ -4,83 +4,100 @@
     "mobile": "(+86)186-5848-3609",
     "email": "rjgcmjl@163.com",
     "educationTitle": "教育背景",
-    "educations": [{
-        "period": "2010.9 - 2012.7",
-        "school": "浙江大学",
-        "degree": "硕士",
-        "major": "软件工程专业"
-    }, {
-        "period": "2006.9 - 2010.7",
-        "school": "浙江大学",
-        "degree": "学士",
-        "major": "软件工程专业"
-    }],
+    "educations": [
+        {
+            "period": "2010.9 - 2012.7",
+            "school": "浙江大学",
+            "degree": "硕士",
+            "major": "软件工程专业"
+        },
+        {
+            "period": "2006.9 - 2010.7",
+            "school": "浙江大学",
+            "degree": "学士",
+            "major": "软件工程专业"
+        }
+    ],
     "careerTitle": "工作经历",
-    "careers": [{
-        "period": "2018.4 - 至今",
-        "company": "微策略软件(杭州)有限公司",
-        "title": "首席软件工程师",
-        "duty": ""
-    },{
-        "period": "2016.9 - 2018.4",
-        "company": "网易",
-        "title": "资深前端开发工程师",
-        "duty": "参与网易杭研院旗下七鱼产品的前端开发，主要工作包括若干重要模块的开发，疑难问题的解决以及对框架的建设；另外，参与了新数据挖掘项目的框架搭建和后续开发；同时本人作为杭研公共技术面试官参与公司招聘工作。"
-    }, {
-        "period": "2015.1 - 2016.8",
-        "company": "Sumscope",
-        "title": "宁波团队前端负责人",
-        "duty": "帮助团队提升业务能力，主要工作内容为开展前端技能培训，学习和推广新技术，建立前端框架和规范，开发UI库，开展移动端Web和App开发，以及尝试前端工程化等。"
-    }, {
-        "period": "2012.7 - 2015.1",
-        "company": "IBM",
-        "title": "Package Solution Consultant",
-        "duty": "Websphere产品实施顾问，服务过很多知名公司。在职期间一直从事前端开发工作，主要是基于Dojo的js开发和Hybrid web app的开发。"
-    }],
+    "careers": [
+        {
+            "period": "2018.4 - 2026.12",
+            "company": "微策略软件(杭州)有限公司",
+            "title": "Principal Software Engineer",
+            "duty": "小组前端开发负责人，负责BI产品前端团队管理与交付管控。协同PO完成需求拆解、技术评估与排期；统筹团队研发交付，保障交付质量与线上稳定性；主导技术难点攻关、技术沉淀与团队能力建设，同步开展AI技术落地实践，探索 Coding Agent、AI 工作流在研发提效场景的应用。"
+        },
+        {
+            "period": "2016.9 - 2018.4",
+            "company": "网易",
+            "title": "资深前端开发工程师",
+            "duty": "负责网易杭研七鱼客服平台前端核心模块研发，承接复杂业务需求、疑难问题排查与内部前端基础设施建设；参与数据挖掘新项目前端架构设计与落地；担任杭研面试官，参与前端岗位技术招聘与人才评估。"
+        },
+        {
+            "period": "2015.1 - 2016.8",
+            "company": "Sumscope",
+            "title": "宁波团队前端负责人",
+            "duty": "负责前端团队能力建设，组织前端技术培训、新技术预研与推广落地；搭建统一前端技术规范、自研UI组件库；主导移动端 Web、Hybrid 应用开发，推进前端工程化体系建设。"
+        },
+        {
+            "period": "2012.7 - 2015.1",
+            "company": "IBM",
+            "title": "Package Solution Consultant",
+            "duty": "WebSphere 产品实施顾问，面向多家头部企业交付实施服务；聚焦前端研发，基于 Dojo 技术栈完成企业级 Web 应用开发以及 Hybrid Web App 交付。"
+        }
+    ],
     "projectTitle": "项目经验",
-    "projects": [{
-        "period": "2017.9 - 2018.4",
-        "company": "网易",
-        "name": "Prophet",
-        "description": "数据挖掘项目，目的在于帮助企业实现精准营销，功能基于大数据和可视化展开。本人参与了前端框架的搭建，目前主要负责可视化功能的开发。技术上采用React技术栈，采用webpack打包，同时结合了网易的前后端分离解决方案。"
-    },{
-        "period": "2016.9 - 2017.9",
-        "company": "网易",
-        "name": "七鱼客服系统",
-        "description": "网易七鱼是全智能云客服系统，帮助企业提升工作效率，降低管理成本，发挥商业价值。本人负责完成了多个重要模块，智能绩效，智能监控，自定义字段和模板，平台管理系统，工单触发器，工单过滤器，权限系统等。技术上采用网易内部统一的NEJ和RegularJS等框架进行开发，对网易的前后端分离技术比较熟悉。"
-    },{
-        "period": "2016.5 - 2016.8",
-        "company": "Sumscope",
-        "name": "Unify Web项目",
-        "description": "该项目旨在实现一套统一的Web UI。由本人一人负责开发和维护。产出类似Bootstrap，包括一套CSS theme和常用的JS plugins。受限于公司资源，插件部分采用第三方成熟出色的插件，部分则由本人自己开发封装。整个项目采用LESS进行预编译，使用Gulp进行构建。"
-    }, {
-        "period": "2015.1 - 2016.5",
-        "company": "Sumscope",
-        "name": "QB产品子功能项目",
-        "description": "QB是Sumscope的主打金融产品，功能庞大。原本采用C++开发，如今新增加的功能模块都采用Web技术进行开发。功能类似股票软件，主要提供金融数据的录入，查看和统计分析。页面有较多的控件，从简单的输入框，下拉框等到Grid，Tree，Chart等。页面相对复杂，有较多SPA的实现，采用过Backbone，AngularJS框架进行过开发。服务器端数据采用WebSocket进行推送。"
-    }, {
-        "period": "2014.6 - 2015.1",
-        "company": "IBM",
-        "name": "Worklight实施项目",
-        "description": "多个基于IBM Worklight的移动端Hybrid web app的实施项目，客户包括铁道部，北京国航，上海可乐，青岛海尔等。IBM Worklight提供了native的壳，Direct update的能力以及调用后台服务的接口等功能，app的所有功能通过Web技术进行实现。Mobile框架使用过JQuery Mobile以及Sencha Touch，历经多个项目，对移动应用的开发现状和常见问题有一定的理解。"
-    }, {
-        "period": "2012.10 - 2014.5",
-        "company": "IBM",
-        "name": "华为实施项目",
-        "description": "在该项目中，本人作为华为唯一的Dojo顾问，负责项目前端框架的搭建，复杂UI控件的开发，以及所有疑难问题的解决和方案的提供。技术上围绕Dojo进行开发，涉及AMD，JS多继承，SPA，路由，I18N，组件的生命周期及相互通信等主题。在项目中，碰到过各种各样的问题，对本人的经验和debug能力有巨大的提升。"
-    }],
+    "projects": [
+        {
+            "period": "2018.4 - 2026.12",
+            "company": "微策略软件(杭州)有限公司",
+            "name": "BI软件开发",
+            "description": "参与多款核心BI产品前端研发，覆盖 MicroStrategy Web、Library、Workstation、Webstation 等 Web 与桌面端应用；主导多源数据接入能力建设，对接本地文件、在线数据源、数据库、第三方服务及 SDK；完成从公司自研 MOJO 框架向 React 技术栈的技术迁移，自研 react-bridge 方案，实现 React 组件在存量 MOJO 系统内无缝复用，解决技术栈迭代痛点，相关方案已获得公司专利；基于 LangChain 实现 AI 相关功能；结合 Coding Agent 工具（GitHub Copilot、OpenCode）搭建研发辅助 AI 工作流，赋能开发提效。"
+        },
+        {
+            "period": "2017.9 - 2018.4",
+            "company": "网易",
+            "name": "Prophet",
+            "description": "面向企业精准营销的数据挖掘可视化项目，依托大数据能力支撑业务分析。参与前端整体架构搭建，承担可视化模块核心开发；基于 React 技术栈 + Webpack 构建，落地网易内部前后端分离标准方案。"
+        },
+        {
+            "period": "2016.9 - 2017.9",
+            "company": "网易",
+            "name": "七鱼客服系统",
+            "description": "网易全链路智能云客服平台，助力企业客服降本增效。负责智能绩效、智能监控、自定义字段与模板、平台管理、工单触发器、工单过滤器、权限体系等核心模块开发；基于 NEJ、RegularJS 等内部框架实现业务，深度落地前后端分离开发模式。"
+        },
+        {
+            "period": "2016.5 - 2016.8",
+            "company": "Sumscope",
+            "name": "Unify Web",
+            "description": "自研统一 Web UI 基础库，独立完成设计、开发与维护。产出标准化主题样式与通用 JS 插件，部分组件基于成熟第三方库封装，部分自主实现；采用 LESS 样式预编译、Gulp 构建流程，统一团队 UI 交互规范。"
+        },
+        {
+            "period": "2015.1 - 2016.5",
+            "company": "Sumscope",
+            "name": "QB产品开发",
+            "description": "金融行情分析主力产品，原有基于 C++ 实现，新增业务模块采用 Web 技术重构开发，面向金融数据录入、查询、统计与可视化分析；包含大量复杂交互控件，如表格、树形组件、图表等，以 SPA 模式实现，先后基于 Backbone、AngularJS 开发，使用 WebSocket 实现实时行情推送。"
+        },
+        {
+            "period": "2014.6 - 2015.1",
+            "company": "IBM",
+            "name": "Worklight实施项目",
+            "description": "多企业级 Hybrid 移动应用交付项目，服务铁道部、国航、可口可乐、海尔等客户；依托 IBM Worklight 容器、热更新与后端网关能力，全部业务逻辑由 Web 技术实现；基于 jQuery Mobile、Sencha Touch 完成移动端开发，积累大量移动端适配与兼容性问题处理经验。"
+        },
+        {
+            "period": "2012.10 - 2014.5",
+            "company": "IBM",
+            "name": "华为实施项目",
+            "description": "项目唯一 Dojo 技术顾问，负责前端整体架构搭建、复杂业务组件开发，统一承接技术难点排查与方案输出；围绕 Dojo 生态落地 AMD 模块化、多继承、SPA 路由、国际化、组件通信与生命周期管理，深度锻炼大型企业应用排错与架构设计能力。"
+        }
+    ],
     "skillTitle": "主要技能",
     "skills": [
-        "深入理解HTML5，CSS3，Javascript；熟悉Jquery，Underscore，RequireJS等传统JS库；熟悉Dojo，并对类似的控件库如ExtJS和EasyUI有开发经验；熟悉用Highcharts和Echarts进行数据可视化；对单页面应用SPA和JS模块化有深入的理解；对JS plugin的封装有丰富的经验。",
-        "熟悉RWD响应式设计；有早期移动端Hybrid App开发经验，对Jquery Mobile和Sencha Touch等移动JS框架有一段时间的使用。",
-        "熟悉新老MVVM框架，从Backbone，Ember，Knockout，到AngularJS，Vue，React，理解各个框架的核心机制和性能优化策略。目前主要使用es6/babel/react技术栈进行开发；Typescript/Angular5学习中。",
-        "有一定的前端工程化实践，熟悉grunt，gulp，webpack等打包工具，目前主要使用webpack。",
-        "对Java，JSP/Servlet等后台技术和概念有很好的理解；熟悉数据结构及算法知识；熟悉Http及网络相关知识；熟悉软件工程相关理论。",
-        "了解Web安全相关内容，理解主要web攻击手段如XSS和CSRF，熟悉XSS防御策略。",
-        "掌握面向对象设计原则，熟悉常见设计模式，并以此指导系统的抽象和设计。",
-        "关注行业和前端领域的前沿技术和发展趋势，如AR/VR，Block Chain，IOT，以及前端领域的PWA，Web Component，WebAssembly等。",
-        "英语:CET-6，能进行一般的口语交流，可以无障碍的阅读软件方面的英文文献。"
+        "前端基础与架构：深入理解 HTML、CSS、JavaScript/TypeScript，具备从传统企业级框架到现代前端生态的全周期经验；熟悉 SPA、模块化、组件抽象、响应式与多端适配，擅长存量系统技术迁移与新旧技术融合。",
+        "框架与可视化：熟练使用 React 现代技术栈，同时具备 Dojo、Backbone、AngularJS 等早期框架实战积累；熟练使用 ECharts、Highcharts 实现复杂业务数据可视化。",
+        "工程化与质量：熟悉前端工程化体系，掌握 Webpack、Vite 等构建工具；理解面向对象、设计模式、网络协议、Web 安全策略，具备架构设计、性能优化与风险管控能力。",
+        "AI 研发能力：熟练运用 GitHub Copilot、OpenCode 等 Coding Agent 提效；熟悉 LangChain，可独立开发 AI 服务、编写 Skill、搭建业务与研发类 AI 工作流。",
+        "综合能力：具备后端基础认知，了解 Java 相关技术；英语 CET-6，可流畅阅读英文技术文档，具备英文技术沟通能力。"
     ],
     "assessmentTitle": "自我评价",
-    "assessment": "8年前端开发经验，经历了Web技术飞速发展的全过程。基础全面扎实，有系统的专业知识，对技术的理解较深入。注重细节，喜欢追根究底，有较强的学习能力和从现象出发分析与解决问题的能力。性格属于完美主义，有良好的审美和独创性。实事求是，公正严明。"
+    "assessment": "十余年前端研发与多年团队管理经验，完整经历 Web 技术生态迭代。前端基础功底扎实，擅长基础设施建设，架构与工程化认知体系完善，注重代码质量与技术风险把控；学习能力强，具备良好的团队协作与技术推动能力。"
 }
